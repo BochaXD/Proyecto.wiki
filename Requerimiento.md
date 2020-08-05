@@ -7,6 +7,8 @@
 * Postgresql 12.0
 * Pentaho Report Designer
 * Power Architect
+## Software Libre
+* GitHub
 
 # Requerimiento
 ## SISTEMA DE INFORMACIÓN: 
@@ -21,3 +23,7 @@
   multidimensional en Postgres.
 * Contar con la información en las tablas de dimensiones y la tabla de hechos
 * Reportes de texto, con diagramas de barras, tipo pastel de la información almacenada en el datawarehouse
+## Software Libre
+* Crear un repositorio en la plataforma GitHub para clocar el código fuente del proyecto y los avances.
+* Crear una Wiki que contenga la documentación del proyecto.
+* Crear una página web con información del proyecto.
