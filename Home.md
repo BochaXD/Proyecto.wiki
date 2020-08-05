@@ -1,4 +1,6 @@
 
+ # PROYECTO INTEGRADOR QUINTO SEMESTRE 
+
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
 <html xmlns="http://www.w3.org/1999/xhtml"
       xmlns:ui="http://java.sun.com/jsf/facelets"
@@ -15,10 +17,12 @@
 				mis pacientes sanitarios de la necesidad de autocuidado. Tengamos en
 				cuenta que vivís en un momento de incertidumbre y estrés enormes.
 				Por ello, cuidarnos a nosotros mismos y ayudar a otros a
-				autocuidarse nos ayuda a mantener una buena disposición anímica.</p>
-
-
-
+				autocuidarse nos ayuda a mantener una buena disposición anímica.</p
 
 </body> 
 </html>
+
+## Autores:
+* Victoria Loja
+* Andres Loachamin
+* Dylan Lopez 
